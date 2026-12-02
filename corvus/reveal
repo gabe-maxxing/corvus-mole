@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+[ "$#" -eq 1 ] || { printf '%s\n' 'Usage: corvus/reveal /absolute/path' >&2; exit 64; }
+case "$1" in
+    /*) ;;
+    *) printf '%s\n' 'Use an absolute path from the scan.' >&2; exit 64 ;;
+esac
+[ -e "$1" ] && [ ! -L "$1" ] || { printf '%s\n' 'The item is missing or is a symbolic link.' >&2; exit 66; }
+exec /usr/bin/open -R "$1"

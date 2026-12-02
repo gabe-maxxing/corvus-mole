@@ -1,3 +1,5 @@
+> **Corvus fork:** Meet [Silt, the disk scout](corvus/README.md). Scan locally and review candidates in Finder.
+
 <p align="right"><b>macOS</b> · <a href="https://github.com/tw93/Mole/tree/windows#readme">Windows</a> · <a href="https://github.com/tw93/Mole/tree/linux#readme">Linux</a></p>
 
 <div align="center">
